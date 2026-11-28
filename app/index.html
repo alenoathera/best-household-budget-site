@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Household Ledger</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-group">
+          <a href="#/" class="brand-link">
+            <span class="brand-icon">❖</span>
+            <span class="brand-title">The Household Ledger</span>
+          </a>
+          <span class="brand-tagline">Monthly household finance &amp; budget companion</span>
+        </div>
+        <div class="header-meta">
+          <span class="sample-badge">Sample household — edit everything</span>
+          <button id="reset-seed-btn" class="btn btn-outline btn-sm" title="Restore sample household figures">Reset Data</button>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Main Navigation">
+        <div class="nav-track">
+          <a href="#/" class="nav-item" data-route="">Dashboard</a>
+          <a href="#/transactions" class="nav-item" data-route="transactions">Transactions</a>
+          <a href="#/budgets" class="nav-item" data-route="budgets">Budgets</a>
+          <a href="#/bills" class="nav-item" data-route="bills">Bills</a>
+          <a href="#/goals" class="nav-item" data-route="goals">Goals</a>
+          <a href="#/guide" class="nav-item" data-route="guide">Guide</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="app" class="main-content" role="main">
+      <!-- Active view rendered dynamically here -->
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-brand">The Household Ledger &bull; Free, offline-first personal financial management.</p>
+        <p class="footer-notice">All figures recompute live. Data is preserved locally in your browser.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
